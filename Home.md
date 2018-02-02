@@ -1,3 +1,16 @@
+# 2018-02-02
+
+## Vad har jag gjort idag?
+Jag har gjort min header och titeln på den. Jag har även gjort ett sökfält.
+
+## Vad har du lärt dig/vad var svårt?
+Det var svårt att få allt att se bra ut både på mobil och på dator. Jag har lärt mig hur man gör en snygg meny med hjälp av Javascript.
+
+## Vad ska du göra nästa gång?
+Jag ska göra min meny och fortsätta allmänt med sidan.
+
+
+
 # 2018-01-19
 
 ## Vad har jag gjort idag?
