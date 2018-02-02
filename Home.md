@@ -1,4 +1,4 @@
-# 2018-09-19
+# 2018-01-19
 
 ## Vad har jag gjort idag?
 Jag har installerat github och börjat arbeta med projektet.
