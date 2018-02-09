@@ -1,12 +1,25 @@
+# 2018-02-09
+
+## Vad har jag gjort idag?
+Jag har fixat min meny.
+
+## Vad har jag lärt mig/vad var svårt?
+Jag har lärt mig hur man gör en meny och det var väldigt svårt att få menyn att funka som jag ville.
+
+## Vad ska jag göra nästa gång?
+Jag ska göra klart smågrejerna på min meny och sedan ska jag göra listorna med de olika länderna på.
+
+
+
 # 2018-02-02
 
 ## Vad har jag gjort idag?
 Jag har gjort min header och titeln på den. Jag har även gjort ett sökfält.
 
-## Vad har du lärt dig/vad var svårt?
+## Vad har jag lärt mig/vad var svårt?
 Det var svårt att få allt att se bra ut både på mobil och på dator. Jag har lärt mig hur man gör en snygg meny med hjälp av Javascript.
 
-## Vad ska du göra nästa gång?
+## Vad ska jag göra nästa gång?
 Jag ska göra min meny och fortsätta allmänt med sidan.
 
 
@@ -16,8 +29,8 @@ Jag ska göra min meny och fortsätta allmänt med sidan.
 ## Vad har jag gjort idag?
 Jag har installerat github och börjat arbeta med projektet.
 
-## Vad har du lärt dig/vad var svårt?
+## Vad har jag lärt mig/vad var svårt?
 Jag har lärt mig hur man använder github. Det var svårt att förstå github. Det var också svårt att börja på hemsidan då jag hade glömt mina skisser...
 
-## Vad ska du göra nästa gång?
+## Vad ska jag göra nästa gång?
 Jag ska fortsätta att göra hemsidan och förhoppningsvis komma igång på riktigt.
