@@ -1,3 +1,16 @@
+# 2018-02-11
+
+## Vad har jag gjort idag?
+Jag har fixat klart min meny, jag har gjort "Populära Resmål" listan och jag har börja på "Alfabetisk Ordning" listan.
+
+## Vad har jag lärt mig/vad var svårt?
+Det var svårt att få till min meny så att den såg ut som jag ville.
+
+## Vad ska jag göra nästa gång?
+Jag ska göra klart "Alfabetisk Ordning" listan och börja på nästa sida.
+
+
+
 # 2018-02-09
 
 ## Vad har jag gjort idag?
