@@ -3,10 +3,10 @@
 ## Vad har jag gjort idag?
 Jag har gjort klart min "Alfabetisk Ordning" lista och även gjort klart nästa delsida.
 
-##Vad har jag lärt mig/vad var svårt?
+## Vad har jag lärt mig/vad var svårt?
 Det var svårt att få allting att se ut som jag ville, men det löste sig till slut.
 
-##Vad ska jag göra nästa gång?
+## Vad ska jag göra nästa gång?
 Jag ska fortsätta med nästa delsida.
 
 
