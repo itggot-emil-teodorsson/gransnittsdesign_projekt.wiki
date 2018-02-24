@@ -1,13 +1,26 @@
+# 2018-02-24
+
+## Vad har jag gjort idag?
+Jag har gjord sidan där man väljer vilket hotell man vill boka.
+
+## Vad har jag lärt mig/vad var svårt?
+Det var svårt att fixa så att allt låg på rätt plats.
+
+## Vad ska jag göra nästa gång?
+Jag ska göra nästa delsida, vilket är en sida med mer info om hotellet man har valt.
+
+
+
 # 2018-02-12
 
 ## Vad har jag gjort idag?
-Jag har gjort klart min "Alfabetisk Ordning" lista och även gjort klart nästa delsida.
+Jag har gjort klart min "Alfabetisk Ordning" lista och även gjort klart sidan där man väljer vilken stad man vill åka till.
 
 ## Vad har jag lärt mig/vad var svårt?
 Det var svårt att få allting att se ut som jag ville, men det löste sig till slut.
 
 ## Vad ska jag göra nästa gång?
-Jag ska fortsätta med nästa delsida.
+Jag ska fortsätta med nästa delsida, vilket är sidan där man väljer hotell.
 
 
 
