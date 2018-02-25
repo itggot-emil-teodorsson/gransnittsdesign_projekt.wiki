@@ -1,7 +1,20 @@
+# 2018-02-25
+
+## Vad har jag gjort idag?
+Jag har gjort sidan där man kan se detaljer om vilket hotell man har valt.
+
+## Vad har jag lärt mig/vad var svårt?
+Det var svårt att omvandla sidan från mobil till dator.
+
+## Vad ska jag göra nästa gång?
+Jag ska börja på sidan där man väljer incheckningsdatum mm.
+
+
+
 # 2018-02-24
 
 ## Vad har jag gjort idag?
-Jag har gjord sidan där man väljer vilket hotell man vill boka.
+Jag har gjort sidan där man väljer vilket hotell man vill boka.
 
 ## Vad har jag lärt mig/vad var svårt?
 Det var svårt att fixa så att allt låg på rätt plats.
