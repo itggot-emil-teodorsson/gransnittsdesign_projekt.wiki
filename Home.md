@@ -1,3 +1,16 @@
+# 2018-03-02
+
+## Vad har jag gjort idag?
+Jag har äntligen fixat min menyknapp och jag har även smått påbörjat min nästa sida.
+
+## Vad har jag lärt mig/vad var svårt?
+Det var mycket svårt att fixa menyknappen.
+
+##Vad ska du göra nästa gång?
+Jag ska fortsätta på sidan jag smått började på idag.
+
+
+
 # 2018-02-25
 
 ## Vad har jag gjort idag?
