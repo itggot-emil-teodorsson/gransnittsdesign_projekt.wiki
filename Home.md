@@ -6,7 +6,7 @@ Jag har äntligen fixat min menyknapp och jag har även smått påbörjat min n�
 ## Vad har jag lärt mig/vad var svårt?
 Det var mycket svårt att fixa menyknappen.
 
-##Vad ska du göra nästa gång?
+## Vad ska du göra nästa gång?
 Jag ska fortsätta på sidan jag smått började på idag.
 
 
