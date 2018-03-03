@@ -1,3 +1,16 @@
+# 2018-03-03
+
+## Vad har jag gjort idag?
+Jag har gjort klart sidan där man väljer incheckningsdatum, sidan där man skriver in kort- och fakturauppgifter och jag har även gjort klart den sidan man kommer till när man har bokat och betalat klart som säger att din resa är beställd. Jag är därmed också klar med detta projekt.
+
+## Vad har jag lärt mig/vad var svårt?
+Det var svårt att få allting att få plats och se bra ut på sidan där man skriver in kortinfo, men jag lyckades ändå tillslut.
+
+## Vad ska jag göra nästa gång?
+Förmodligen inget då jag är klar med min sida.
+
+
+
 # 2018-03-02
 
 ## Vad har jag gjort idag?
