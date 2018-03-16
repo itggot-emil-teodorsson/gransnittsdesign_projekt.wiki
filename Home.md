@@ -1,3 +1,15 @@
+# 2018-03-16
+
+## Vad har jag gjort idag?
+Jag har fixat med stasis och sass
+
+## Vad har jag lärt mig/vad var svårt?
+Jag har lärt mig mer om hur man använder stasis och sass
+
+## Vad ska jag göra nästa gång?
+Jag ska fortsätta med stasis och sass
+
+
 # 2018-03-03
 
 ## Vad har jag gjort idag?
