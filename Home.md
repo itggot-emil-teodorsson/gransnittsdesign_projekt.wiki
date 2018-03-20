@@ -1,3 +1,15 @@
+# 2018-03-20
+
+## Vad har jag gjort idag?
+Jag har gjort så att alla mina css filer är i en css fil med hjälp utav sass
+
+## Vad har jag lärt mig/vad var svårt?
+Det var jobbigt att gå igenom alla filer och titta vad som behövdes tas bort, men inget var så svårt.
+
+## Vad ska jag göra nästa gång?
+Jag ska fortsätta med att arbeta med stasis
+
+
 # 2018-03-16
 
 ## Vad har jag gjort idag?
