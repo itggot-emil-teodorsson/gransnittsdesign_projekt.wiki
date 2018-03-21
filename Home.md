@@ -1,3 +1,14 @@
+# 2018-03-21
+
+## Vad har jag gjort idag?
+Jag har fixat stasis på alla sidor och håller på med att fixa det sista med css så att det ser ut som det gjorde förut.
+
+## Vad har jag lärt mig/vad var svårt?
+Det är lite trixigt att fixa css i det här stadiet men det löser sig alltid tillslut
+
+## Vad ska jag göra nästa gång?
+Jag ska fortsätta att fixa med css
+
 # 2018-03-20
 
 ## Vad har jag gjort idag?
