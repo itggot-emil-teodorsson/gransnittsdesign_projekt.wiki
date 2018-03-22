@@ -1,3 +1,16 @@
+# 2018-03-22
+
+## Vad har jag gjort idag?
+Jag har fixat klar med stasis och är därmed klar med stasis-anpassningen av min sida.
+
+## Vad har jag lärt mig/vad var svårt?
+Det var lite klurigt att få allt på rätt plats, så som det var förut, men jag lyckades tillslut.
+
+## Vad ska jag göra nästa gång?
+Antagligen spela in presentationsvideon.
+
+
+
 # 2018-03-21
 
 ## Vad har jag gjort idag?
